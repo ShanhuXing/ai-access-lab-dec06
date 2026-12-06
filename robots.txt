@@ -1,0 +1,8 @@
+# GITHUB-90E0CC58393416EF-P4
+User-agent: GPTBot
+Disallow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://shanhuxing.github.io/ai-access-lab-dec06/sitemap.xml
